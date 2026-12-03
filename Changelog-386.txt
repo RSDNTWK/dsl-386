@@ -37,6 +37,79 @@ ion release asuswrt merlin changelog
              protocol references, TCP conntrack parsing, futex PI ownership,
              filename conversion, Samba SPNEGO memory, and stale file references.
   - FIXED:   Disabled the IPv6 Telnet server and legacy Telnet state.
+  - FIXED:   fix(firmware): handle ION release suffixes.
+  - FIXED:   fix(webui): improve firmware release popup layout.
+  - FIXED:   fix(httpd): restore HTTPS certificate generation and
+             display.
+  - FIXED:   fix(httpd): enforce global login attempt budget.
+  - FIXED:   fix(strongswan): bound RSA public-key parameters.
+  - FIXED:   fix(pppd): reject unsolicited EAP and bound quoted logs.
+  - FIXED:   fix(openvpn): harden imported client profiles.
+  - FIXED:   fix(bgpd): discard malformed Prefix-SID attributes.
+  - FIXED:   fix(ipsec): guard IKEv1 informational redirects.
+  - FIXED:   fix(ipsec): prevent global IKE admission lockout.
+  - FIXED:   fix(ospfd): guard opaque LSA packet debug callbacks.
+  - FIXED:   fix(ipsec): preserve auth throttle lockouts.
+  - FIXED:   fix(net): preserve allocating protocol for cloned sockets.
+  - FIXED:   fix(rc): disable IPv6 telnet server and legacy state.
+  - FIXED:   fix(vfat): bound UTF-8 to UTF-16 filename conversion.
+  - FIXED:   fix(ospfd): validate TE TED LSA scope and lengths.
+  - FIXED:   fix(ospfd): validate segment routing TLV bounds.
+  - FIXED:   fix(webui): correct sysinfo firmware version display.
+  - FIXED:   fix(ssh): limit pre-authentication slot exhaustion.
+  - FIXED:   fix(firewall): fail closed on filter restore errors.
+  - FIXED:   fix(ospfd): log invalid extended prefix fields.
+  - FIXED:   fix(webui): standardize DSL firmware version display.
+  - FIXED:   fix(httpd): release login lock when session expires.
+  - FIXED:   fix(firewall): tighten fallback handling and validation.
+  - FIXED:   fix(frr): throttle repetitive bgpd peer logs.
+  - CHANGED: openssl35: enable parallel compile.
+  - CHANGED: openssl35: remove deprecated parameter.
+  - FIXED:   Ported CVE-2026-107496 fix for legacy OpenSSL 1.1.
+  - FIXED:   Ported 2 cve fixes for legacy OpenSSL 1.1.
+  - FIXED:   fix(httpd): stop following planted symlinks for connlist
+             and wlan log.
+  - ADDED:   webui: align FRR status icons with /images/New_ui/.
+  - FIXED:   fix(busybox): restore udhcpc option sanitizing
+             (CONFIG_FEATURE_UDHCPC_SANITIZEOPT).
+  - FIXED:   fix(httpd): admit remote logins before password check.
+  - FIXED:   fix(openconnect): bound server MTU and receive buffers to
+             their capacity.
+  - FIXED:   fix(acme.sh): validate account URL and refuse unsafe conf
+             values.
+  - CHANGED: bgpd: size large community display string from its
+             contents.
+  - FIXED:   fix(conntrack): bound TCP option parsing.
+  - CHANGED: openssl11-compat: fence cached pointers after ARM
+             compare-and-swap.
+  - CHANGED: netfilter: nat: limit port clash resolution attempts.
+  - FIXED:   fix(ipsec): key username throttle on source and fail open
+             when full.
+  - FIXED:   fix(openvpn): keep pushed routes from capturing local
+             subnets.
+  - FIXED:   fix(ssh): reserve pre-auth slots for LAN and cap WAN /48
+             prefixes.
+  - FIXED:   fix(futex): keep PI owner state consistent on fixup faults.
+  - CHANGED: linux-2.6.36: fget: check that the fd still exists after
+             getting a ref.
+  - FIXED:   fix(samba): reclaim SPNEGO negTokenInit allocations.
+  - FIXED:   fix(bgpd): bound labeled-unicast NLRI label reads.
+  - FIXED:   fix(bgpd): prevent stale ORF prefix-list references.
+  - FIXED:   fix(bgpd): reject refreshes for unnegotiated families.
+  - FIXED:   fix(bgpd): bound outgoing attribute encoding.
+  - FIXED:   fix(ospfd): handle header-only opaque LSAs safely.
+  - FIXED:   fix(ospfd): handle oversized LSA flooding.
+  - FIXED:   fix(bgpd): bound tunnel encap headers.
+  - FIXED:   fix(bgpd): reject malformed tunnel encap lengths.
+  - FIXED:   fix(bgpd): guard SRv6 transposition without labels.
+  - FIXED:   fix(bfdd): restrict control socket permissions.
+  - FIXED:   fix(bgpd): bound FQDN capability reads.
+  - FIXED:   fix(ospfd): bound Grace LSA TLV walk.
+  - FIXED:   fix(bgpd): guard stale labelpool callbacks.
+  - FIXED:   fix(bgpd): reject empty MP_REACH NLRI.
+  - FIXED:   fix(bgpd): reject oversized ORF lengths.
+  - UPDATED: openvpn: update to 2.7.10.
+  - UPDATED: Updated Changelog and bumped revision to 386.16_2-ion.
 
 
 386.16-ion (27-Nov-2026)
