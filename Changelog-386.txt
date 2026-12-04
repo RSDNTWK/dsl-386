@@ -2,7 +2,7 @@ ion release asuswrt merlin changelog
 ====================================
 
 
-386.16_2-ion (XX-XXX-2026)
+386.16_2-ion (04-Dec-2026)
   - UPDATED: OpenSSL 3.5 to 3.5.10.
   - THANKS: RSDNTWK for the OpenSSL 1.1 compatibility shim backport
             and additional symbols from RSDNTWK/shim-backport.
